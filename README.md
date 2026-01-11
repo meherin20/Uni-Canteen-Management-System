@@ -186,10 +186,4 @@ The frontend will run on `http://localhost:5173`
 - `npm run preview` - Preview production build
 - `npm run lint` - Run ESLint
 
-## 👤 Author
 
-**Mutasim Fuad Rafi**
-
-## 📄 License
-
-ISC License
