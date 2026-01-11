@@ -1,0 +1,13 @@
+{
+  "name": "unican",
+  "version": "1.0.0",
+  "description": "UniCan - University Canteen Management System",
+  "scripts": {
+    "start": "./start-servers.sh",
+    "start:frontend": "cd Frontend && npm run dev",
+    "start:backend": "cd Backend && npm run dev"
+  },
+  "dependencies": {
+    "nodemailer": "^7.0.11"
+  }
+}
