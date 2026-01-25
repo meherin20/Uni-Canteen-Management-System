@@ -14,7 +14,7 @@ export const getCart = async (req, res) => {
             cart = await Cart.create({
                 user: req.userId,
                 items: [],
-                beverage: { name: null, price: 0 }
+                beverage: { name: null, quantity: 0, price: 0 }
             });
         }
 
@@ -46,7 +46,7 @@ export const addToCart = async (req, res) => {
                 user: req.userId,
                 shop: item.shop,
                 items: [],
-                beverage: { name: null, price: 0 }
+                beverage: { name: null, quantity: 0, price: 0 }
             });
         }
 
@@ -171,7 +171,7 @@ export const clearCart = async (req, res) => {
 
         cart.items = [];
         cart.shop = null;
-        cart.beverage = { name: null, price: 0 };
+            cart.beverage = { name: null, quantity: 0, price: 0 };
         await cart.save();
 
         return res.status(200).json({ message: "Cart cleared successfully", cart });
@@ -183,7 +183,7 @@ export const clearCart = async (req, res) => {
 // Update beverage selection
 export const updateBeverage = async (req, res) => {
     try {
-        const { beverageName } = req.body;
+        const { beverageName, quantity } = req.body;
 
         const beveragePrices = {
             "Water": 20,
@@ -196,15 +196,17 @@ export const updateBeverage = async (req, res) => {
             return res.status(404).json({ message: "Cart not found" });
         }
 
-        if (beverageName === null || beverageName === "") {
-            cart.beverage = { name: null, price: 0 };
-        } else if (beveragePrices[beverageName]) {
+        if (beverageName === null || beverageName === "" || quantity === 0 || quantity === null) {
+            cart.beverage = { name: null, quantity: 0, price: 0 };
+        } else if (beveragePrices[beverageName] && quantity > 0) {
+            const unitPrice = beveragePrices[beverageName];
             cart.beverage = {
                 name: beverageName,
-                price: beveragePrices[beverageName]
+                quantity: quantity,
+                price: unitPrice * quantity
             };
         } else {
-            return res.status(400).json({ message: "Invalid beverage selection" });
+            return res.status(400).json({ message: "Invalid beverage selection or quantity" });
         }
 
         await cart.save();

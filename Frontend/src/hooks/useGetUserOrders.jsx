@@ -28,12 +28,12 @@ const useGetUserOrders = () => {
         };
 
         fetchOrders();
-        // Refresh every 5 seconds to check for status updates (especially "delivered" status)
+        // Refresh every 30 seconds for status updates (reduced from 5s for better performance)
         const interval = setInterval(() => {
             if (userData && userData.role === "user") {
                 fetchOrders();
             }
-        }, 5000);
+        }, 30000);
         return () => clearInterval(interval);
     }, [userData, dispatch]);
 };

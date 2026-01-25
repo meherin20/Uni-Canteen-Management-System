@@ -9,7 +9,7 @@ import Nav from "../components/Nav";
 import { IoIosArrowRoundBack } from "react-icons/io";
 import { ClipLoader } from "react-spinners";
 import useGetCart from "../hooks/useGetCart";
-import { FaShoppingBag, FaMapMarkerAlt, FaCreditCard } from "react-icons/fa";
+import { FaShoppingBag, FaMapMarkerAlt, FaCreditCard, FaChevronDown, FaChevronUp } from "react-icons/fa";
 import { GiWaterBottle } from "react-icons/gi";
 
 function Checkout() {
@@ -54,14 +54,18 @@ function Checkout() {
         floor: 1
     });
     const [paymentMethod, setPaymentMethod] = useState("Cash on Delivery");
-    const [beverage, setBeverage] = useState(null);
+    const [beverage, setBeverage] = useState({ name: null, quantity: 0 });
+    const [beverageExpanded, setBeverageExpanded] = useState(false);
 
     // Calculate delivery charge
     const calculateDeliveryCharge = (floor) => {
         const baseCharge = 20;
-        const chargePerFloor = 5;
-        const additionalCharge = floor > 1 ? (floor - 1) * chargePerFloor : 0;
-        return baseCharge + additionalCharge;
+        // Floors 1-5: Base charge only (20৳)
+        // Floors 6-9: Base charge + 30৳ extra (50৳)
+        if (floor >= 6 && floor <= 9) {
+            return baseCharge + 30;
+        }
+        return baseCharge;
     };
 
     // Use server cart if available, otherwise use localStorage cart
@@ -77,31 +81,67 @@ function Checkout() {
         return sum + (price * quantity);
     }, 0) || 0;
 
-    const beveragePrice = beverage === "Water" ? 20 : beverage === "Coke" || beverage === "Sprite" ? 25 : 0;
+    const beverageUnitPrice = beverage.name === "Water" ? 20 : beverage.name === "Coke" || beverage.name === "Sprite" ? 25 : 0;
+    const beveragePrice = beverageUnitPrice * (beverage.quantity || 0);
     const itemSubtotal = subtotal + beveragePrice;
     const deliveryCharge = calculateDeliveryCharge(deliveryLocation.floor);
     const total = itemSubtotal + deliveryCharge;
 
     useEffect(() => {
         if (cartData?.beverage?.name) {
-            setBeverage(cartData.beverage.name);
+            setBeverage({ 
+                name: cartData.beverage.name, 
+                quantity: cartData.beverage.quantity || 1 
+            });
+            if (cartData.beverage.quantity > 0) {
+                setBeverageExpanded(true);
+            }
         } else if (localCart?.beverage?.name) {
-            setBeverage(localCart.beverage.name);
+            setBeverage({ 
+                name: localCart.beverage.name, 
+                quantity: localCart.beverage.quantity || 1 
+            });
+            if (localCart.beverage.quantity > 0) {
+                setBeverageExpanded(true);
+            }
         }
     }, [cartData, localCart]);
 
-    const handleBeverageChange = async (beverageName) => {
-        setBeverage(beverageName);
+    const handleBeverageQuantityChange = async (beverageName, newQuantity) => {
+        if (newQuantity < 0) return;
+        
+        const updatedBeverage = newQuantity === 0 
+            ? { name: null, quantity: 0 }
+            : { name: beverageName, quantity: newQuantity };
+        
+        setBeverage(updatedBeverage);
+        
+        // Auto-expand section when adding a beverage
+        if (newQuantity > 0) {
+            setBeverageExpanded(true);
+        }
+        
         if (isLocalCart) {
             // Update localStorage cart
-            const updatedCart = { ...localCart, beverage: { name: beverageName, price: beverageName === "Water" ? 20 : (beverageName === "Coke" || beverageName === "Sprite") ? 25 : 0 } };
+            const unitPrice = beverageName === "Water" ? 20 : (beverageName === "Coke" || beverageName === "Sprite") ? 25 : 0;
+            const updatedCart = { 
+                ...localCart, 
+                beverage: { 
+                    name: updatedBeverage.name, 
+                    quantity: updatedBeverage.quantity,
+                    price: unitPrice * updatedBeverage.quantity 
+                } 
+            };
             localStorage.setItem('localCart', JSON.stringify(updatedCart));
             setLocalCart(updatedCart);
         } else {
             try {
                 const response = await axios.put(
                     `${serverUrl}/api/cart/beverage`,
-                    { beverageName },
+                    { 
+                        beverageName: updatedBeverage.name, 
+                        quantity: updatedBeverage.quantity 
+                    },
                     { withCredentials: true }
                 );
                 dispatch(setCartData(response.data));
@@ -195,7 +235,13 @@ function Checkout() {
                         price: cartItem.price
                     })),
                     shopName: shopName,
-                    beverage: localCart.beverage || null
+                    beverage: (localCart.beverage && localCart.beverage.name && localCart.beverage.quantity > 0) 
+                        ? { 
+                            name: localCart.beverage.name, 
+                            quantity: localCart.beverage.quantity || 1,
+                            price: localCart.beverage.price || 0
+                          }
+                        : null
                 };
             } else {
                 // Normal flow - use server cart
@@ -283,10 +329,13 @@ function Checkout() {
                                         </div>
                                     );
                                 })}
-                                {beverage && (
+                                {beverage && beverage.name && beverage.quantity > 0 && (
                                     <div className="flex justify-between items-center pt-2 border-t border-gray-100">
-                                        <p className="text-gray-800 font-medium">{beverage}</p>
-                                        <span className="text-gray-700 font-semibold">{beveragePrice}৳</span>
+                                        <div className="flex-1">
+                                            <p className="text-gray-800 font-medium">{beverage.name}</p>
+                                            <p className="text-sm text-gray-500">Qty: {beverage.quantity}</p>
+                                        </div>
+                                        <span className="text-gray-700 font-semibold ml-4">{beveragePrice}৳</span>
                                     </div>
                                 )}
                             </div>
@@ -395,30 +444,79 @@ function Checkout() {
 
                             {/* Beverage Selection */}
                             <div>
-                                <div className="flex items-center gap-3 mb-4">
-                                    <GiWaterBottle className="text-[#ff4d2d] text-xl" />
-                                    <h3 className="text-xl font-bold text-gray-900">Add Beverage</h3>
-                                </div>
-                                <div className="grid grid-cols-3 gap-3">
-                                    {["Water", "Coke", "Sprite"].map((bev) => (
-                                        <button
-                                            key={bev}
-                                            type="button"
-                                            onClick={() => handleBeverageChange(beverage === bev ? null : bev)}
-                                            className={`px-4 py-3 rounded-xl border-2 transition-all font-semibold ${
-                                                beverage === bev
-                                                    ? "border-[#ff4d2d] bg-gradient-to-r from-[#ff4d2d]/10 to-[#ff6b4d]/10 text-[#ff4d2d] shadow-md"
-                                                    : "border-gray-200 text-gray-700 hover:border-[#ff4d2d]/50 hover:bg-gray-50"
-                                            }`}
-                                        >
-                                            {bev}
-                                        </button>
-                                    ))}
-                                </div>
-                                {beverage && (
-                                    <p className="mt-3 text-sm text-gray-600 font-medium">
-                                        {beverage} added: {beveragePrice}৳
-                                    </p>
+                                <button
+                                    type="button"
+                                    onClick={() => setBeverageExpanded(!beverageExpanded)}
+                                    className="w-full flex items-center justify-between gap-3 mb-4 p-3 rounded-xl hover:bg-gray-50 transition-all group"
+                                >
+                                    <div className="flex items-center gap-3">
+                                        <GiWaterBottle className="text-[#ff4d2d] text-xl" />
+                                        <h3 className="text-xl font-bold text-gray-900">Add Beverage</h3>
+                                    </div>
+                                    <div className="flex items-center gap-2">
+                                        {beverage.name && beverage.quantity > 0 && (
+                                            <span className="text-sm font-semibold text-[#ff4d2d]">
+                                                {beverage.quantity} {beverage.name}
+                                            </span>
+                                        )}
+                                        {beverageExpanded ? (
+                                            <FaChevronUp className="text-[#ff4d2d] text-lg transition-transform" />
+                                        ) : (
+                                            <FaChevronDown className="text-gray-400 group-hover:text-[#ff4d2d] text-lg transition-transform" />
+                                        )}
+                                    </div>
+                                </button>
+                                {beverageExpanded && (
+                                    <div className="space-y-3 animate-fade-in">
+                                        {["Water", "Coke", "Sprite"].map((bev) => {
+                                            const bevQuantity = beverage.name === bev ? beverage.quantity : 0;
+                                            const bevUnitPrice = bev === "Water" ? 20 : 25;
+                                            return (
+                                                <div 
+                                                    key={bev}
+                                                    className={`p-4 rounded-xl border-2 transition-all ${
+                                                        bevQuantity > 0
+                                                            ? "border-[#ff4d2d] bg-gradient-to-r from-[#ff4d2d]/10 to-[#ff6b4d]/10 shadow-md"
+                                                            : "border-gray-200 hover:border-[#ff4d2d]/50 hover:bg-gray-50"
+                                                    }`}
+                                                >
+                                                    <div className="flex items-center justify-between">
+                                                        <div className="flex-1">
+                                                            <h4 className="font-semibold text-gray-900 mb-1">{bev}</h4>
+                                                            <p className="text-sm text-gray-600">{bevUnitPrice}৳ each</p>
+                                                        </div>
+                                                        <div className="flex items-center gap-3">
+                                                            <button
+                                                                type="button"
+                                                                onClick={() => handleBeverageQuantityChange(bev, Math.max(0, bevQuantity - 1))}
+                                                                className="w-8 h-8 rounded-full border-2 border-gray-300 hover:border-[#ff4d2d] hover:bg-[#ff4d2d] hover:text-white flex items-center justify-center transition-all font-bold text-gray-600 hover:text-white disabled:opacity-50 disabled:cursor-not-allowed"
+                                                                disabled={bevQuantity === 0}
+                                                            >
+                                                                -
+                                                            </button>
+                                                            <span className="w-12 text-center font-bold text-gray-900 text-lg">
+                                                                {bevQuantity}
+                                                            </span>
+                                                            <button
+                                                                type="button"
+                                                                onClick={() => handleBeverageQuantityChange(bev, bevQuantity + 1)}
+                                                                className="w-8 h-8 rounded-full border-2 border-gray-300 hover:border-[#ff4d2d] hover:bg-[#ff4d2d] hover:text-white flex items-center justify-center transition-all font-bold text-gray-600 hover:text-white"
+                                                            >
+                                                                +
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                    {bevQuantity > 0 && (
+                                                        <div className="mt-2 pt-2 border-t border-gray-200">
+                                                            <p className="text-sm text-gray-700 font-medium text-right">
+                                                                {bevQuantity} × {bevUnitPrice}৳ = {bevQuantity * bevUnitPrice}৳
+                                                            </p>
+                                                        </div>
+                                                    )}
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
                                 )}
                             </div>
 

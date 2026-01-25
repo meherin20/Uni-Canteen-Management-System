@@ -27,24 +27,59 @@ function SignUp() {
   const dispatch = useDispatch();
 
   const handleSignUp = async () => {
+    // Client-side validation
+    if (!fullName || !fullName.trim()) {
+      setErr("Full name is required");
+      return;
+    }
+    if (!email || !email.trim()) {
+      setErr("Email is required");
+      return;
+    }
+    if (!mobileNumber || !mobileNumber.trim()) {
+      setErr("Mobile number is required");
+      return;
+    }
+    if (!password || password.length < 6) {
+      setErr("Password must be at least 6 characters long");
+      return;
+    }
+    if (!role) {
+      setErr("Please select a role");
+      return;
+    }
+
     setLoading(true);
+    setErr("");
+    
     try {
       const result = await axios.post(
         `${serverUrl}/api/auth/signup`,
         {
-          fullName,
-          email,
-          mobileNumber,
+          fullName: fullName.trim(),
+          email: email.trim(),
+          mobileNumber: mobileNumber.trim(),
           password,
           role,
         },
         { withCredentials: true }
       );
-      dispatch(setUserData(result.data));
-      setErr("");
-      setLoading(false);
+      
+      // Verify response contains user data
+      if (result.data && result.data._id) {
+        dispatch(setUserData(result.data));
+        setErr("");
+        setLoading(false);
+        // Navigate to home page after successful signup
+        navigate("/");
+      } else {
+        setErr("Signup successful but user data not received. Please try logging in.");
+        setLoading(false);
+      }
     } catch (error) {
-      setErr(error?.response?.data?.message);
+      console.error("Signup error:", error);
+      const errorMessage = error?.response?.data?.message || error?.message || "Signup failed. Please try again.";
+      setErr(errorMessage);
       setLoading(false);
     }
   };

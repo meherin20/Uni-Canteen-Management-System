@@ -28,9 +28,7 @@ const useGetOwnerOrders = () => {
         };
 
         fetchOrders();
-        // Refresh every 10 seconds for real-time updates
-        const interval = setInterval(fetchOrders, 10000);
-        return () => clearInterval(interval);
+        // Auto-refresh disabled - orders will only load on initial mount
     }, [userData, dispatch]);
 };
 

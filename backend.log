@@ -7,11 +7,971 @@
 [33m[nodemon] watching path(s): *.*[39m
 [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
 [32m[nodemon] starting `node index.js`[39m
-(node:99740) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+(node:63211) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70157) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70224) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70312) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///Users/meherinsohani/Downloads/UniCan-main/Backend/routes/order.routes.js:8
+    assignDeliveryPerson,
+    ^^^^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/order.controllers.js' does not provide an export named 'assignDeliveryPerson'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:213:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:320:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70343) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///Users/meherinsohani/Downloads/UniCan-main/Backend/routes/order.routes.js:8
+    assignDeliveryPerson,
+    ^^^^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/order.controllers.js' does not provide an export named 'assignDeliveryPerson'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:213:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:320:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70369) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///Users/meherinsohani/Downloads/UniCan-main/Backend/routes/order.routes.js:8
+    assignDeliveryPerson,
+    ^^^^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/order.controllers.js' does not provide an export named 'assignDeliveryPerson'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:213:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:320:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70713) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///Users/meherinsohani/Downloads/UniCan-main/Backend/routes/order.routes.js:8
+    assignDeliveryPerson,
+    ^^^^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/order.controllers.js' does not provide an export named 'assignDeliveryPerson'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:213:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:320:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:70732) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///Users/meherinsohani/Downloads/UniCan-main/Backend/routes/order.routes.js:8
+    assignDeliveryPerson,
+    ^^^^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/order.controllers.js' does not provide an export named 'assignDeliveryPerson'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:213:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:320:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:77110) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:78716) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///Users/meherinsohani/Downloads/UniCan-main/Backend/routes/order.routes.js:8
+    assignDeliveryPerson,
+    ^^^^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/order.controllers.js' does not provide an export named 'assignDeliveryPerson'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:213:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:320:5)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v20.20.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:79488) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:82519) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:82558) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:83103) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:4243) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
 Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
 To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
 (Use `node --trace-warnings ...` to show where the warning was created)
 [dotenv@17.2.3] injecting env (8) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Server is running on port 8000
+MongoDB connected successfully
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:4839) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:4908) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:4967) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:5057) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:5139) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:5190) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+Server is running on port 8000
+MongoDB connected successfully
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:6235) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:6371) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:6442) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Server is running on port 8000
+MongoDB connected successfully
+Error: ENOENT: no such file or directory, open 'public/chcknfry.png'
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:7179) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:7269) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Server is running on port 8000
+MongoDB connected successfully
+Edit item request received:
+Item ID: 697510be5bdbf59eac606ff5
+Request body: [Object: null prototype] {
+  name: 'Chicken Fry',
+  category: 'Fast Food',
+  price: '80',
+  foodType: 'NonVeg'
+}
+Request file: File present
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:7949) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:11901) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:11947) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:12008) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:12580) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:23404) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:37634) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:37716) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:37967) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:42785) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:42844) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:42897) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:42948) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:43007) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:43044) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:43087) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+MongoDB connected successfully
+[32m[nodemon] starting `node index.js`[39m
+(node:43123) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:43166) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:45806) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:46793) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:47571) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52004) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52086) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52122) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52166) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52209) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52270) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52320) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52479) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52522) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52591) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52634) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:52702) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:54202) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:54321) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:54357) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+Login attempt failed - User not found for email: rahmanmahiya21@gmail.com
+Broadcast order error: ValidationError: Order validation failed: total: Path `total` is required., subtotal: Path `subtotal` is required., deliveryLocation.floor: Path `deliveryLocation.floor` is required., deliveryLocation.roomNumber: Path `deliveryLocation.roomNumber` is required., deliveryLocation.mobileNumber: Path `deliveryLocation.mobileNumber` is required., deliveryLocation.address: Path `deliveryLocation.address` is required., deliveryLocation.name: Path `deliveryLocation.name` is required., shop: Path `shop` is required., paymentMethod: `cod` is not a valid enum value for path `paymentMethod`.
+    at Document.invalidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3370:32)
+    at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3145:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3086:3)
+    at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+    at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5) {
+  errors: {
+    total: ValidatorError: Path `total` is required.
+        at SchemaNumber.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'total',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    subtotal: ValidatorError: Path `subtotal` is required.
+        at SchemaNumber.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'subtotal',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    'deliveryLocation.floor': ValidatorError: Path `deliveryLocation.floor` is required.
+        at SchemaNumber.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'deliveryLocation.floor',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    'deliveryLocation.roomNumber': ValidatorError: Path `deliveryLocation.roomNumber` is required.
+        at SchemaString.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'deliveryLocation.roomNumber',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    'deliveryLocation.mobileNumber': ValidatorError: Path `deliveryLocation.mobileNumber` is required.
+        at SchemaString.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'deliveryLocation.mobileNumber',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    'deliveryLocation.address': ValidatorError: Path `deliveryLocation.address` is required.
+        at SchemaString.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'deliveryLocation.address',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    'deliveryLocation.name': ValidatorError: Path `deliveryLocation.name` is required.
+        at SchemaString.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'deliveryLocation.name',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    shop: ValidatorError: Path `shop` is required.
+        at SchemaObjectId.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'required',
+      path: 'shop',
+      value: undefined,
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    },
+    paymentMethod: ValidatorError: `cod` is not a valid enum value for path `paymentMethod`.
+        at SchemaString.doValidate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/schemaType.js:1425:13)
+        at validatePath (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3137:24)
+        at model.$__validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:3083:21)
+        at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at async model.validate (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/document.js:2663:5)
+        at async model.validateBeforeSave (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+        at async Kareem.execPre (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/kareem/index.js:65:24)
+        at async model.$__save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:369:5)
+        at async model.save (/Users/meherinsohani/Downloads/UniCan-main/Backend/node_modules/mongoose/lib/model.js:609:5)
+        at async broadcastOrder (file:///Users/meherinsohani/Downloads/UniCan-main/Backend/controllers/order.controllers.js:442:9) {
+      properties: [Object],
+      kind: 'enum',
+      path: 'paymentMethod',
+      value: 'cod',
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    }
+  },
+  _message: 'Order validation failed'
+}
+Login attempt failed - User not found for email: msohani2330420@bscse.uiu.ac.bd
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:58021) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:58065) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:59091) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:61757) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:67539) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:67582) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:67627) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Server is running on port 8000
+MongoDB connected successfully
+Login attempt failed - User not found for email: rahmanmahiya21@gmail.com
+Login attempt failed - User not found for email: rahmanmahiya21@gmail.com
+User created successfully: rahmanmahiya21@gmail.com (owner)
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:16104) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Server is running on port 8000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:16147) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:18867) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:19001) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server is running on port 8000
+MongoDB connected successfully
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+(node:20612) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/meherinsohani/Downloads/UniCan-main/Backend/index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/meherinsohani/Downloads/UniCan-main/Backend/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
 Server is running on port 8000
 MongoDB connected successfully

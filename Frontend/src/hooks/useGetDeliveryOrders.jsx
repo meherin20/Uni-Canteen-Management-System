@@ -17,6 +17,7 @@ const useGetDeliveryOrders = () => {
                 const response = await axios.get(`${serverUrl}/api/order/delivery-orders`, {
                     withCredentials: true
                 });
+                console.log("Delivery orders response:", response.data);
                 dispatch(setDeliveryOrders(response.data));
                 dispatch(setError(null));
             } catch (error) {
@@ -28,7 +29,7 @@ const useGetDeliveryOrders = () => {
         };
 
         fetchOrders();
-        // Refresh every 10 seconds for real-time updates
+        // Refresh every 10 seconds to get new delivery notifications
         const interval = setInterval(fetchOrders, 10000);
         return () => clearInterval(interval);
     }, [userData, dispatch]);

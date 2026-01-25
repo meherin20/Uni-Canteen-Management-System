@@ -41,7 +41,11 @@ function KitchenManagement() {
         withCredentials: true,
       });
       if (response.data && Array.isArray(response.data)) {
-        setShops(response.data);
+        // Filter out "Cafe Shaan" from the shops list
+        const filteredShops = response.data.filter(
+          (shop) => shop.name?.toLowerCase() !== "cafe shaan"
+        );
+        setShops(filteredShops);
       } else {
         setShops([]);
       }
@@ -118,7 +122,7 @@ function KitchenManagement() {
                       <img
                         src={getShopImage(shop.name) || shop.image || "https://via.placeholder.com/150"}
                         alt={shop.name}
-                        className="w-24 h-24 object-cover rounded-lg border border-gray-200"
+                        className="w-24 h-24 object-contain rounded-lg border border-gray-200 bg-gray-50"
                         onError={(e) => {
                           // Fallback to placeholder if image fails to load
                           e.target.src = "https://via.placeholder.com/150";

@@ -6,6 +6,7 @@ const orderSlice = createSlice({
         userOrders: [],
         ownerOrders: [],
         deliveryOrders: [],
+        deliveryNotifications: [],
         isLoading: false,
         error: null
     },
@@ -17,7 +18,18 @@ const orderSlice = createSlice({
             state.ownerOrders = action.payload;
         },
         setDeliveryOrders: (state, action) => {
-            state.deliveryOrders = action.payload;
+            // Handle new response format with assignedOrders and notifications
+            if (action.payload.assignedOrders) {
+                state.deliveryOrders = action.payload.assignedOrders;
+                state.deliveryNotifications = action.payload.notifications || [];
+            } else {
+                // Fallback for old format
+                state.deliveryOrders = action.payload;
+                state.deliveryNotifications = [];
+            }
+        },
+        setDeliveryNotifications: (state, action) => {
+            state.deliveryNotifications = action.payload;
         },
         addOrder: (state, action) => {
             state.userOrders.unshift(action.payload);
@@ -51,7 +63,8 @@ const orderSlice = createSlice({
 export const { 
     setUserOrders, 
     setOwnerOrders, 
-    setDeliveryOrders, 
+    setDeliveryOrders,
+    setDeliveryNotifications,
     addOrder, 
     updateOrder,
     setLoading, 

@@ -1,6 +1,6 @@
 import express from "express";
 import isAuth from "../middlewares/isAuth.js";
-import { addItem, deleteItem, editItem, getItemById, getItemsByShop } from "../controllers/item.controllers.js";
+import { addItem, deleteItem, editItem, getItemById, getItemsByShop, searchItems } from "../controllers/item.controllers.js";
 import { upload } from "../middlewares/multer.js";
 
 
@@ -13,5 +13,6 @@ itemRouter.post("/edit-item/:itemId",isAuth,upload.single("image"),editItem)
 itemRouter.get("/get-by-id/:itemId",isAuth,getItemById)
 itemRouter.get("/delete/:itemId",isAuth,deleteItem)
 itemRouter.get("/shop/:shopId",isAuth,getItemsByShop)
+itemRouter.get("/search",isAuth,searchItems)
 
 export default itemRouter;

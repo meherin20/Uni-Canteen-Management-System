@@ -7,6 +7,7 @@ import axios from "axios";
 import { serverUrl } from "../App";
 import { setMyShopData } from "../redux/ownerSlice";
 import { ClipLoader } from "react-spinners";
+import { getItemImage } from "../utils/imageMapper";
 
 function EditItem() {
   const navigate = useNavigate();
@@ -39,27 +40,69 @@ function EditItem() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    
+    // Validation
+    if (!name || !name.trim()) {
+      alert("Please enter an item name");
+      return;
+    }
+    if (!category) {
+      alert("Please select a category");
+      return;
+    }
+    if (!foodType) {
+      alert("Please select a food type");
+      return;
+    }
+    const priceNum = parseFloat(price);
+    if (isNaN(priceNum) || priceNum < 0) {
+      alert("Please enter a valid price");
+      return;
+    }
+
     setLoading(true);
     try {
       const formData = new FormData();
-      formData.append("name", name);
+      formData.append("name", name.trim());
       formData.append("category", category);
-      formData.append("price", price);
+      formData.append("price", priceNum.toString());
       formData.append("foodType", foodType);
       if (backendImage) {
         formData.append("image", backendImage);
       }
+      
+      // Add timeout for faster feedback
       const result = await axios.post(
         `${serverUrl}/api/item/edit-item/${itemId}`, 
         formData,
-        { withCredentials: true }
+        { 
+          withCredentials: true,
+          headers: {
+            'Content-Type': 'multipart/form-data'
+          },
+          timeout: 30000 // 30 second timeout
+        }
       );
-      dispatch(setMyShopData(result.data));
+      
+      // Update Redux state if shop data is returned
+      if (result.data) {
+        dispatch(setMyShopData(result.data));
+      }
+      
+      // Show success and navigate immediately
       setLoading(false);
+      alert("Item updated successfully!");
       navigate("/kitchen-management");
     } catch (error) {
-      console.log(error);
+      console.error("Error updating item:", error);
       setLoading(false);
+      
+      if (error.code === 'ECONNABORTED') {
+        alert("Request timed out. Please check your connection and try again.");
+      } else {
+        const errorMessage = error.response?.data?.message || error.message || "Failed to update item. Please try again.";
+        alert(errorMessage);
+      }
     }
   };
 
@@ -81,7 +124,11 @@ function EditItem() {
   useEffect(()=>{
       setName(currentItem?.name || "");
       setPrice(currentItem?.price || 0);
-      setFrontendImage(currentItem?.image || "");
+      // Use image mapper to get the correct image, fallback to item's image or empty string
+      const mappedImage = currentItem?.name 
+        ? getItemImage(currentItem.name, currentItem?.image || "")
+        : (currentItem?.image || "");
+      setFrontendImage(mappedImage);
       setCategory(currentItem?.category || "");
       setFoodType(currentItem?.foodType || "");
   },[currentItem])
@@ -131,9 +178,19 @@ function EditItem() {
               <div className="mt-4">
                 <img
                   src={frontendImage}
-                  alt="Shop"
-                  className="w-full h-48 object-cover rounded-lg border"
+                  alt={name || "Food item"}
+                  className="w-full h-48 object-contain rounded-lg border bg-gray-50"
+                  onError={(e) => {
+                    // Fallback to placeholder if image fails to load
+                    e.target.src = "https://via.placeholder.com/400x200?text=Food+Image";
+                    e.target.onerror = null; // Prevent infinite loop
+                  }}
                 />
+              </div>
+            )}
+            {!frontendImage && (
+              <div className="mt-4 w-full h-48 bg-gray-100 rounded-lg border border-gray-300 flex items-center justify-center">
+                <p className="text-gray-400 text-sm">No image available</p>
               </div>
             )}
           </div>
@@ -143,7 +200,9 @@ function EditItem() {
               Price
             </label>
             <input
-              type="text"
+              type="number"
+              step="0.01"
+              min="0"
               placeholder="0.00"
               className="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
               onChange={(e) => setPrice(e.target.value)}
@@ -182,8 +241,12 @@ function EditItem() {
             </select>
           </div>
             
-          <button className="w-full bg-[#ff4d2d] text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-orange-600 hover:shadow-lg transition-all duration-200 cursor-pointer" disabled={loading}>
-            {loading? <ClipLoader size={20} color="white"/> : "Save" }
+          <button 
+            type="submit"
+            className="w-full bg-[#ff4d2d] text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-orange-600 hover:shadow-lg transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed" 
+            disabled={loading}
+          >
+            {loading ? <ClipLoader size={20} color="white"/> : "Save"}
           </button>
         </form>
       </div>

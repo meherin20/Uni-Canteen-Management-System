@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { FaLocationDot } from "react-icons/fa6";
 import { FaSearch } from "react-icons/fa";
 import { FiShoppingCart } from "react-icons/fi";
@@ -9,8 +9,11 @@ import { setUserData } from "../redux/userSlice";
 import { serverUrl } from "../App";
 import { FaPlus } from "react-icons/fa6";
 import { TbReceiptBitcoin } from "react-icons/tb";
+import { FaTruck } from "react-icons/fa";
+import { FaCheckCircle } from "react-icons/fa";
 import { useNavigate } from 'react-router-dom';
 import useGetCart from "../hooks/useGetCart";
+import { getItemImage } from "../utils/imageMapper";
 
 function Nav() {
   const { userData, currentCity } = useSelector((state) => state.user);
@@ -20,6 +23,12 @@ function Nav() {
   const [showInfo, setShowInfo] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
   const [localCartCount, setLocalCartCount] = useState(0);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [searchResults, setSearchResults] = useState([]);
+  const [showSearchResults, setShowSearchResults] = useState(false);
+  const searchTimeoutRef = useRef(null);
+  const searchRefMobile = useRef(null);
+  const searchRefDesktop = useRef(null);
   const dispatch = useDispatch();
   const navigate = useNavigate();
   
@@ -27,6 +36,69 @@ function Nav() {
   if (userData) {
     useGetCart();
   }
+
+  // Handle search input change with debouncing
+  useEffect(() => {
+    if (searchQuery.trim().length === 0) {
+      setSearchResults([]);
+      setShowSearchResults(false);
+      return;
+    }
+
+    // Clear previous timeout
+    if (searchTimeoutRef.current) {
+      clearTimeout(searchTimeoutRef.current);
+    }
+
+    // Set new timeout for debounced search
+    searchTimeoutRef.current = setTimeout(async () => {
+      try {
+        const response = await axios.get(
+          `${serverUrl}/api/item/search?query=${encodeURIComponent(searchQuery)}`,
+          { withCredentials: true }
+        );
+        setSearchResults(response.data || []);
+        setShowSearchResults(true);
+      } catch (error) {
+        console.error("Search error:", error);
+        setSearchResults([]);
+        setShowSearchResults(false);
+      }
+    }, 300); // 300ms debounce
+
+    return () => {
+      if (searchTimeoutRef.current) {
+        clearTimeout(searchTimeoutRef.current);
+      }
+    };
+  }, [searchQuery]);
+
+  // Close search results when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      const isMobileClick = searchRefMobile.current && searchRefMobile.current.contains(event.target);
+      const isDesktopClick = searchRefDesktop.current && searchRefDesktop.current.contains(event.target);
+      
+      if (!isMobileClick && !isDesktopClick) {
+        setShowSearchResults(false);
+      }
+    };
+
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, []);
+
+  // Handle item click - navigate to shop
+  const handleItemClick = (item) => {
+    if (item.shop && item.shop._id) {
+      navigate(`/shop/${item.shop._id}`);
+      setSearchQuery("");
+      setSearchResults([]);
+      setShowSearchResults(false);
+    }
+  };
 
   // Check localStorage for cart count if server cart is empty
   useEffect(() => {
@@ -93,13 +165,41 @@ function Nav() {
             <FaLocationDot size={22} className="text-[#ff4d2d]" />
             <div className="w-[80%] truncate text-gray-700 font-medium text-sm">{currentCity}</div>
           </div>
-          <div className="w-[80%] flex items-center gap-[10px] px-2">
+          <div className="w-[80%] flex items-center gap-[10px] px-2 relative" ref={searchRefMobile}>
             <FaSearch size={20} className="text-[#ff4d2d]" />
             <input
               type="text"
               placeholder="Search delicious food..."
               className="px-2 text-gray-700 outline-0 w-full bg-transparent placeholder-gray-400"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              onFocus={() => searchQuery.trim().length > 0 && setShowSearchResults(true)}
             />
+            {showSearchResults && searchResults.length > 0 && (
+              <div className="absolute top-full left-0 right-0 mt-2 bg-white rounded-xl shadow-2xl border border-gray-100 max-h-[400px] overflow-y-auto z-[10001]">
+                {searchResults.map((item) => (
+                  <div
+                    key={`${item._id}-${item.shop._id}`}
+                    onClick={() => handleItemClick(item)}
+                    className="flex items-center gap-3 p-3 hover:bg-gray-50 cursor-pointer border-b border-gray-100 last:border-b-0 transition-colors"
+                  >
+                    <img
+                      src={getItemImage(item.name, item.image)}
+                      alt={item.name}
+                      className="w-16 h-16 object-cover rounded-lg"
+                      onError={(e) => {
+                        e.target.src = "https://via.placeholder.com/64x64?text=Food";
+                      }}
+                    />
+                    <div className="flex-1 min-w-0">
+                      <p className="font-semibold text-gray-900 truncate">{item.name}</p>
+                      <p className="text-sm text-gray-600 truncate">{item.shop.name}</p>
+                      <p className="text-sm font-bold text-[#ff4d2d]">{item.price}৳</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       )}
@@ -116,13 +216,41 @@ function Nav() {
             <FaLocationDot size={22} className="text-[#ff4d2d]" />
             <div className="w-[80%] truncate text-gray-700 font-semibold text-sm">{currentCity}</div>
           </div>
-          <div className="w-[80%] flex items-center gap-[10px] px-4">
+          <div className="w-[80%] flex items-center gap-[10px] px-4 relative" ref={searchRefDesktop}>
             <FaSearch size={20} className="text-[#ff4d2d]" />
             <input
               type="text"
               placeholder="Search delicious food..."
               className="px-2 text-gray-700 outline-0 w-full bg-transparent placeholder-gray-400 font-medium"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              onFocus={() => searchQuery.trim().length > 0 && setShowSearchResults(true)}
             />
+            {showSearchResults && searchResults.length > 0 && (
+              <div className="absolute top-full left-0 right-0 mt-2 bg-white rounded-xl shadow-2xl border border-gray-100 max-h-[400px] overflow-y-auto z-[10001]">
+                {searchResults.map((item) => (
+                  <div
+                    key={`${item._id}-${item.shop._id}`}
+                    onClick={() => handleItemClick(item)}
+                    className="flex items-center gap-3 p-3 hover:bg-gray-50 cursor-pointer border-b border-gray-100 last:border-b-0 transition-colors"
+                  >
+                    <img
+                      src={getItemImage(item.name, item.image)}
+                      alt={item.name}
+                      className="w-16 h-16 object-cover rounded-lg"
+                      onError={(e) => {
+                        e.target.src = "https://via.placeholder.com/64x64?text=Food";
+                      }}
+                    />
+                    <div className="flex-1 min-w-0">
+                      <p className="font-semibold text-gray-900 truncate">{item.name}</p>
+                      <p className="text-sm text-gray-600 truncate">{item.shop.name}</p>
+                      <p className="text-sm font-bold text-[#ff4d2d]">{item.price}৳</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       )}
@@ -199,6 +327,40 @@ function Nav() {
                 </span>
               )}
             </div>
+            
+            {/* Assigned Orders Button - Desktop */}
+            <div 
+              className="hidden md:flex items-center gap-2 cursor-pointer px-4 py-2.5 rounded-xl bg-white/80 backdrop-blur-sm text-[#ff4d2d] font-semibold hover:bg-white transition-all duration-300 border border-[#ff4d2d]/20 shadow-md"
+              onClick={() => navigate("/assigned-orders")}
+            >
+              <FaTruck size={20}/>
+              <span>Assigned Order</span>
+            </div>
+            
+            {/* Assigned Orders Button - Mobile */}
+            <div 
+              className="md:hidden flex items-center cursor-pointer px-3 py-2.5 rounded-xl bg-white/80 backdrop-blur-sm text-[#ff4d2d] font-semibold border border-[#ff4d2d]/20 shadow-md"
+              onClick={() => navigate("/assigned-orders")}
+            >
+              <FaTruck size={20}/>
+            </div>
+            
+            {/* Completed Orders Button - Desktop */}
+            <div 
+              className="hidden md:flex items-center gap-2 cursor-pointer px-4 py-2.5 rounded-xl bg-white/80 backdrop-blur-sm text-[#ff4d2d] font-semibold hover:bg-white transition-all duration-300 border border-[#ff4d2d]/20 shadow-md"
+              onClick={() => navigate("/completed-orders")}
+            >
+              <FaCheckCircle size={20}/>
+              <span>Completed Order</span>
+            </div>
+            
+            {/* Completed Orders Button - Mobile */}
+            <div 
+              className="md:hidden flex items-center cursor-pointer px-3 py-2.5 rounded-xl bg-white/80 backdrop-blur-sm text-[#ff4d2d] font-semibold border border-[#ff4d2d]/20 shadow-md"
+              onClick={() => navigate("/completed-orders")}
+            >
+              <FaCheckCircle size={20}/>
+            </div>
           </>
         ) : (
           <>
@@ -219,18 +381,18 @@ function Nav() {
 
         
         <div className="relative">
-          <div
+        <div
             className="w-[45px] h-[45px] rounded-full flex items-center justify-center bg-gradient-to-br from-[#ff4d2d] to-[#ff6b4d] text-white text-lg shadow-xl font-bold cursor-pointer hover:scale-110 transition-transform duration-300 border-2 border-white"
-            onClick={() => setShowInfo((prev) => !prev)}
-          >
-            {userData?.fullName.slice(0, 1).toUpperCase()}
-          </div>
+          onClick={() => setShowInfo((prev) => !prev)}
+        >
+          {userData?.fullName.slice(0, 1).toUpperCase()}
+        </div>
           
-          {showInfo && (
+        {showInfo && (
             <div className="absolute top-[60px] right-0 w-[200px] bg-white/95 backdrop-blur-xl rounded-2xl p-5 flex flex-col gap-3 z-[10000] border border-gray-100 shadow-2xl animate-fade-in">
               <div className="text-lg font-bold text-gray-900 pb-2 border-b border-gray-200">
-                {userData?.fullName}
-              </div>
+              {userData?.fullName}
+            </div>
               {userData?.role == "user" && (
                 <div 
                   className="md:hidden text-[#ff4d2d] font-semibold cursor-pointer hover:text-[#ff6b4d] transition-colors py-1"
@@ -250,17 +412,17 @@ function Nav() {
                     setShowInfo(false);
                   }}
                 >
-                My Orders
+              My Orders
                 </div>
               )}
-              <div
+            <div
                 className="text-[#ff4d2d] font-semibold cursor-pointer hover:text-[#ff6b4d] transition-colors py-1"
-                onClick={handleLogOut}
-              >
-                Log Out
-              </div>
+              onClick={handleLogOut}
+            >
+              Log Out
             </div>
-          )}
+          </div>
+        )}
         </div>
       </div>
     </div>

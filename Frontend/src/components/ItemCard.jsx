@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, memo } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -360,9 +360,14 @@ function ItemCard({ item, shopName }) {
         <div className="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden group hover:shadow-xl transition-all duration-300">
             <div className="relative h-52 overflow-hidden">
                 <img 
-                    src={item.image} 
+                    src={item.image || "https://via.placeholder.com/400x200?text=Food+Image"} 
                     alt={item.name} 
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    onError={(e) => {
+                        // Fallback to placeholder if image fails to load
+                        e.target.src = "https://via.placeholder.com/400x200?text=Food+Image";
+                        e.target.onerror = null; // Prevent infinite loop
+                    }}
                 />
                 <div className="absolute top-3 right-3">
                     <span className={`px-3 py-1.5 rounded-full text-xs font-bold shadow-lg backdrop-blur-sm ${
@@ -424,4 +429,4 @@ function ItemCard({ item, shopName }) {
     );
 }
 
-export default ItemCard;
+export default memo(ItemCard);

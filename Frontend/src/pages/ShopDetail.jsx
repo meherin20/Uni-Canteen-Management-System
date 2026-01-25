@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useMemo } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { useSelector } from "react-redux";
 import axios from "axios";
@@ -8,28 +8,9 @@ import Nav from "../components/Nav";
 import { IoIosArrowRoundBack } from "react-icons/io";
 import { ClipLoader } from "react-spinners";
 import { FaUtensils, FaMapMarkerAlt, FaShoppingCart } from "react-icons/fa";
-import bhortaImg from "../assets/bhortas.jpeg";
-import khichuriDimImg from "../assets/Egg-Khichuri.png";
-import friedRiceImg from "../assets/friedrice.png";
-import machImg from "../assets/mach.png";
-import khichuriMurgiImg from "../assets/khichurimurgi.png";
-import teheriImg from "../assets/teheri.png";
-import polaoRoastImg from "../assets/polao-roast.png";
-import shadaBhatImg from "../assets/shadabhaat.png";
-import chowmeinImg from "../assets/chowmein.png";
-import shormaImg from "../assets/shorma.png";
-import pizzaImg from "../assets/pizza.png";
-import burgerImg from "../assets/burger.png";
-import sandwichImg from "../assets/sandwich.png";
-import chickenRollImg from "../assets/chickenroll.png";
-import pattiesImg from "../assets/patties.png";
-import olympiaImg from "../assets/olympia.png";
-import khansImg from "../assets/khanspic.png";
-import brewImg from "../assets/brew.png";
-import neptuneImg from "../assets/neptune.png";
-import cpImg from "../assets/cp.png";
+import { getShopImage, mapItemsWithImages } from "../utils/imageMapper";
 
-function ShopDetail() {
+const ShopDetail = React.memo(function ShopDetail() {
     const { shopId } = useParams();
     const navigate = useNavigate();
     const { userData } = useSelector((state) => state.user);
@@ -38,19 +19,10 @@ function ShopDetail() {
     const [loading, setLoading] = useState(true);
     const [localCartCount, setLocalCartCount] = useState(0);
     
-    // Get shop image from assets
-    const getShopImage = (shopName) => {
-        const imageMap = {
-            "Olympia Kitchen": olympiaImg,
-            "Khans Kitchen": khansImg,
-            "Brew": brewImg,
-            "Neptune": neptuneImg,
-            "CP": cpImg
-        };
-        return imageMap[shopName] || null;
-    };
+    // Memoize shop image to avoid recalculation
+    const shopImage = useMemo(() => shop ? getShopImage(shop.name) : null, [shop]);
     
-    // Update local cart count for non-logged-in users
+    // Update local cart count - optimized: removed frequent polling
     useEffect(() => {
         const updateLocalCartCount = () => {
             if (!userData && typeof window !== 'undefined') {
@@ -70,11 +42,12 @@ function ShopDetail() {
             }
         };
         updateLocalCartCount();
-        const interval = setInterval(updateLocalCartCount, 500);
+        // Only listen to events (removed 500ms interval)
         window.addEventListener('cartUpdated', updateLocalCartCount);
+        window.addEventListener('storage', updateLocalCartCount);
         return () => {
-            clearInterval(interval);
             window.removeEventListener('cartUpdated', updateLocalCartCount);
+            window.removeEventListener('storage', updateLocalCartCount);
         };
     }, [userData, cartData]);
 
@@ -94,63 +67,8 @@ function ShopDetail() {
                             const kitchenData = JSON.parse(tempKitchenData);
                             // Verify it's the correct kitchen
                             if (kitchenData.name.toLowerCase().trim() === shopName.toLowerCase().trim()) {
-                                // Replace item images with custom images
-                                const itemsWithCustomImages = (kitchenData.items || []).map(item => {
-                                    const itemName = item.name.toLowerCase().trim();
-                                    // Check for chowmein/chawmein first
-                                    if (itemName.includes('chawmein') || itemName.includes('chowmein')) {
-                                        return { ...item, image: chowmeinImg };
-                                    }
-                                    // Check for shorma/shawarma
-                                    if (itemName === 'shorma' || itemName === 'shawarma' || itemName.includes('shorma') || itemName.includes('shawarma')) {
-                                        return { ...item, image: shormaImg };
-                                    }
-                                    // Check for pizza
-                                    if (itemName === 'pizza' || itemName.includes('pizza')) {
-                                        return { ...item, image: pizzaImg };
-                                    }
-                                    // Check for burger
-                                    if (itemName === 'burger' || itemName.includes('burger')) {
-                                        return { ...item, image: burgerImg };
-                                    }
-                                    // Check for sandwich
-                                    if (itemName === 'sandwich' || itemName.includes('sandwich')) {
-                                        return { ...item, image: sandwichImg };
-                                    }
-                                    // Check for chicken roll
-                                    if (itemName === 'chicken roll' || itemName.includes('chicken roll') || itemName.includes('chickenroll')) {
-                                        return { ...item, image: chickenRollImg };
-                                    }
-                                    // Check for patties/patis
-                                    if (itemName === 'patties' || itemName === 'patis' || itemName.includes('patties') || itemName.includes('patis')) {
-                                        return { ...item, image: pattiesImg };
-                                    }
-                                    if (itemName.includes('bhorta')) {
-                                        return { ...item, image: bhortaImg };
-                                    }
-                                    if (itemName.includes('khichuri') && itemName.includes('dim')) {
-                                        return { ...item, image: khichuriDimImg };
-                                    }
-                                    if (itemName.includes('khichuri') && itemName.includes('murgi')) {
-                                        return { ...item, image: khichuriMurgiImg };
-                                    }
-                                    if (itemName.includes('fried rice') || (itemName.includes('fried') && itemName.includes('rice'))) {
-                                        return { ...item, image: friedRiceImg };
-                                    }
-                                    if (itemName === 'mach' || itemName.includes('mach')) {
-                                        return { ...item, image: machImg };
-                                    }
-                                    if (itemName.includes('teheri')) {
-                                        return { ...item, image: teheriImg };
-                                    }
-                                    if (itemName.includes('polao') && itemName.includes('roast')) {
-                                        return { ...item, image: polaoRoastImg };
-                                    }
-                                    if (itemName.includes('shada bhat') || itemName.includes('shada bhat')) {
-                                        return { ...item, image: shadaBhatImg };
-                                    }
-                                    return item;
-                                });
+                                // Replace item images with custom images using utility
+                                const itemsWithCustomImages = mapItemsWithImages(kitchenData.items || []);
                                 setShop({
                                     _id: shopId,
                                     name: kitchenData.name,
@@ -207,63 +125,85 @@ function ShopDetail() {
                     
                     console.log(`Found ${itemsResponse.data.length} items for ${foundShop.name}`);
                     
-                    // Replace item images with custom images
-                    const itemsWithCustomImages = itemsResponse.data.map(item => {
-                        const itemName = item.name.toLowerCase().trim();
-                        // Check for chowmein/chawmein first (before other checks that might match)
-                        if (itemName === 'chawmein' || itemName === 'chowmein' || itemName.includes('chawmein') || itemName.includes('chowmein')) {
-                            return { ...item, image: chowmeinImg };
+                    // If no items found, try to use defaultKitchens fallback for known shops
+                    let itemsToDisplay = itemsResponse.data;
+                    if (itemsToDisplay.length === 0) {
+                        // Check if this is a known shop that should have default items
+                        const defaultKitchens = [
+                            {
+                                name: "Olympia Kitchen",
+                                items: [
+                                    { _id: "olympia-1", name: "Fried Rice + Chicken Curry", price: 120, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "olympia-2", name: "Khichuri + Dim", price: 60, category: "Fast Food", foodType: "Veg" },
+                                    { _id: "olympia-3", name: "Khichuri + Murgi", price: 90, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "olympia-4", name: "Teheri", price: 120, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "olympia-5", name: "Polao + Roast", price: 120, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "olympia-6", name: "Shada Bhat (plate)", price: 20, category: "Fast Food", foodType: "Veg" },
+                                    { _id: "olympia-7", name: "Bhorta (Shutki / Aloo / 12 Mishali)", price: 10, category: "Fast Food", foodType: "Veg" },
+                                    { _id: "olympia-8", name: "Mach", price: 50, category: "Fast Food", foodType: "NonVeg" }
+                                ]
+                            },
+                            {
+                                name: "Khans Kitchen",
+                                items: [
+                                    { _id: "khans-1", name: "Patties", price: 50, category: "Snacks", foodType: "Veg" },
+                                    { _id: "khans-2", name: "Chicken Roll", price: 30, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "khans-3", name: "Sandwich", price: 45, category: "Sandwiches", foodType: "Veg" },
+                                    { _id: "khans-4", name: "Burger", price: 50, category: "Burgers", foodType: "NonVeg" },
+                                    { _id: "khans-5", name: "Pizza", price: 50, category: "Fast Food", foodType: "Veg" },
+                                    { _id: "khans-6", name: "Shorma", price: 70, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "khans-7", name: "Chawmein", price: 40, category: "Chinese", foodType: "Veg" }
+                                ]
+                            },
+                            {
+                                name: "Brew",
+                                items: [
+                                    { _id: "brew-1", name: "Black Coffee", price: 25, category: "Drinks", foodType: "Veg" },
+                                    { _id: "brew-2", name: "Latte", price: 40, category: "Drinks", foodType: "Veg" },
+                                    { _id: "brew-3", name: "Choco Mello", price: 50, category: "Drinks", foodType: "Veg" },
+                                    { _id: "brew-4", name: "Brownie", price: 40, category: "Desserts", foodType: "Veg" }
+                                ]
+                            },
+                            {
+                                name: "Neptune",
+                                items: [
+                                    { _id: "neptune-1", name: "Singara", price: 10, category: "Snacks", foodType: "Veg" },
+                                    { _id: "neptune-2", name: "Porota", price: 20, category: "Snacks", foodType: "Veg" },
+                                    { _id: "neptune-3", name: "Dal Bhaji", price: 20, category: "Snacks", foodType: "Veg" },
+                                    { _id: "neptune-4", name: "Jilapi", price: 10, category: "Desserts", foodType: "Veg" },
+                                    { _id: "neptune-5", name: "Lemon Cha", price: 10, category: "Drinks", foodType: "Veg" },
+                                    { _id: "neptune-6", name: "Dudh Cha", price: 10, category: "Drinks", foodType: "Veg" }
+                                ]
+                            },
+                            {
+                                name: "CP",
+                                items: [
+                                    { _id: "cp-1", name: "Chicken Ball", price: 30, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "cp-2", name: "Burger", price: 150, category: "Burgers", foodType: "NonVeg" },
+                                    { _id: "cp-3", name: "Chicken Nuggets", price: 40, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "cp-4", name: "Chicken Lollipop", price: 50, category: "Fast Food", foodType: "NonVeg" },
+                                    { _id: "cp-5", name: "Chicken Fry", price: 80, category: "Fast Food", foodType: "NonVeg" }
+                                ]
+                            }
+                        ];
+                        const defaultKitchen = defaultKitchens.find(k => 
+                            k.name.toLowerCase().trim() === foundShop.name.toLowerCase().trim()
+                        );
+                        if (defaultKitchen && defaultKitchen.items) {
+                            itemsToDisplay = defaultKitchen.items;
+                            console.log(`Using default items for ${foundShop.name}`);
                         }
-                        // Check for shorma/shawarma
-                        if (itemName === 'shorma' || itemName === 'shawarma' || itemName.includes('shorma') || itemName.includes('shawarma')) {
-                            return { ...item, image: shormaImg };
-                        }
-                        // Check for pizza
-                        if (itemName === 'pizza' || itemName.includes('pizza')) {
-                            return { ...item, image: pizzaImg };
-                        }
-                        // Check for burger
-                        if (itemName === 'burger' || itemName.includes('burger')) {
-                            return { ...item, image: burgerImg };
-                        }
-                        // Check for sandwich
-                        if (itemName === 'sandwich' || itemName.includes('sandwich')) {
-                            return { ...item, image: sandwichImg };
-                        }
-                        // Check for chicken roll
-                        if (itemName === 'chicken roll' || itemName.includes('chicken roll') || itemName.includes('chickenroll')) {
-                            return { ...item, image: chickenRollImg };
-                        }
-                        // Check for patties/patis
-                        if (itemName === 'patties' || itemName === 'patis' || itemName.includes('patties') || itemName.includes('patis')) {
-                            return { ...item, image: pattiesImg };
-                        }
-                        if (itemName.includes('bhorta')) {
-                            return { ...item, image: bhortaImg };
-                        }
-                        if (itemName.includes('khichuri') && itemName.includes('dim')) {
-                            return { ...item, image: khichuriDimImg };
-                        }
-                        if (itemName.includes('khichuri') && itemName.includes('murgi')) {
-                            return { ...item, image: khichuriMurgiImg };
-                        }
-                        if (itemName.includes('fried rice') || (itemName.includes('fried') && itemName.includes('rice'))) {
-                            return { ...item, image: friedRiceImg };
-                        }
-                        if (itemName === 'mach' || itemName.includes('mach')) {
-                            return { ...item, image: machImg };
-                        }
-                        if (itemName.includes('teheri')) {
-                            return { ...item, image: teheriImg };
-                        }
-                        if (itemName.includes('polao') && itemName.includes('roast')) {
-                            return { ...item, image: polaoRoastImg };
-                        }
-                        if (itemName.includes('shada bhat') || itemName.includes('shada bhat')) {
-                            return { ...item, image: shadaBhatImg };
-                        }
-                        return item;
-                    });
+                    }
+                    
+                    // Remove duplicates based on item name (case-insensitive)
+                    const uniqueItems = itemsToDisplay.filter((item, index, self) =>
+                        index === self.findIndex((t) => 
+                            t.name?.toLowerCase().trim() === item.name?.toLowerCase().trim()
+                        )
+                    );
+                    
+                    // Replace item images with custom images using utility
+                    const itemsWithCustomImages = mapItemsWithImages(uniqueItems);
                     // Use proper kitchen image instead of placeholder
                     const shopImage = getShopImage(foundShop.name) || foundShop.image;
                     setShop({ ...foundShop, image: shopImage, items: itemsWithCustomImages });
@@ -291,63 +231,85 @@ function ShopDetail() {
                         
                         console.log(`Found ${itemsResponse.data.length} items for ${shopByName.name}`);
                         
-                        // Replace item images with custom images
-                        const itemsWithCustomImages = itemsResponse.data.map(item => {
-                            const itemName = item.name.toLowerCase().trim();
-                            // Check for chowmein/chawmein first
-                            if (itemName.includes('chawmein') || itemName.includes('chowmein')) {
-                                return { ...item, image: chowmeinImg };
+                        // If no items found, try to use defaultKitchens fallback for known shops
+                        let itemsToDisplay = itemsResponse.data;
+                        if (itemsToDisplay.length === 0) {
+                            // Check if this is a known shop that should have default items
+                            const defaultKitchens = [
+                                {
+                                    name: "Olympia Kitchen",
+                                    items: [
+                                        { _id: "olympia-1", name: "Fried Rice + Chicken Curry", price: 120, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "olympia-2", name: "Khichuri + Dim", price: 60, category: "Fast Food", foodType: "Veg" },
+                                        { _id: "olympia-3", name: "Khichuri + Murgi", price: 90, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "olympia-4", name: "Teheri", price: 120, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "olympia-5", name: "Polao + Roast", price: 120, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "olympia-6", name: "Shada Bhat (plate)", price: 20, category: "Fast Food", foodType: "Veg" },
+                                        { _id: "olympia-7", name: "Bhorta (Shutki / Aloo / 12 Mishali)", price: 10, category: "Fast Food", foodType: "Veg" },
+                                        { _id: "olympia-8", name: "Mach", price: 50, category: "Fast Food", foodType: "NonVeg" }
+                                    ]
+                                },
+                                {
+                                    name: "Khans Kitchen",
+                                    items: [
+                                        { _id: "khans-1", name: "Patties", price: 50, category: "Snacks", foodType: "Veg" },
+                                        { _id: "khans-2", name: "Chicken Roll", price: 30, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "khans-3", name: "Sandwich", price: 45, category: "Sandwiches", foodType: "Veg" },
+                                        { _id: "khans-4", name: "Burger", price: 50, category: "Burgers", foodType: "NonVeg" },
+                                        { _id: "khans-5", name: "Pizza", price: 50, category: "Fast Food", foodType: "Veg" },
+                                        { _id: "khans-6", name: "Shorma", price: 70, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "khans-7", name: "Chawmein", price: 40, category: "Chinese", foodType: "Veg" }
+                                    ]
+                                },
+                                {
+                                    name: "Brew",
+                                    items: [
+                                        { _id: "brew-1", name: "Black Coffee", price: 25, category: "Drinks", foodType: "Veg" },
+                                        { _id: "brew-2", name: "Latte", price: 40, category: "Drinks", foodType: "Veg" },
+                                        { _id: "brew-3", name: "Choco Mello", price: 50, category: "Drinks", foodType: "Veg" },
+                                        { _id: "brew-4", name: "Brownie", price: 40, category: "Desserts", foodType: "Veg" }
+                                    ]
+                                },
+                                {
+                                    name: "Neptune",
+                                    items: [
+                                        { _id: "neptune-1", name: "Singara", price: 10, category: "Snacks", foodType: "Veg" },
+                                        { _id: "neptune-2", name: "Porota", price: 20, category: "Snacks", foodType: "Veg" },
+                                        { _id: "neptune-3", name: "Dal Bhaji", price: 20, category: "Snacks", foodType: "Veg" },
+                                        { _id: "neptune-4", name: "Jilapi", price: 10, category: "Desserts", foodType: "Veg" },
+                                        { _id: "neptune-5", name: "Lemon Cha", price: 10, category: "Drinks", foodType: "Veg" },
+                                        { _id: "neptune-6", name: "Dudh Cha", price: 10, category: "Drinks", foodType: "Veg" }
+                                    ]
+                                },
+                                {
+                                    name: "CP",
+                                    items: [
+                                        { _id: "cp-1", name: "Chicken Ball", price: 30, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "cp-2", name: "Burger", price: 150, category: "Burgers", foodType: "NonVeg" },
+                                        { _id: "cp-3", name: "Chicken Nuggets", price: 40, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "cp-4", name: "Chicken Lollipop", price: 50, category: "Fast Food", foodType: "NonVeg" },
+                                        { _id: "cp-5", name: "Chicken Fry", price: 80, category: "Fast Food", foodType: "NonVeg" }
+                                    ]
+                                }
+                            ];
+                            const defaultKitchen = defaultKitchens.find(k => 
+                                k.name.toLowerCase().trim() === shopByName.name.toLowerCase().trim()
+                            );
+                            if (defaultKitchen && defaultKitchen.items) {
+                                itemsToDisplay = defaultKitchen.items;
+                                console.log(`Using default items for ${shopByName.name}`);
                             }
-                            // Check for shorma/shawarma
-                            if (itemName === 'shorma' || itemName === 'shawarma' || itemName.includes('shorma') || itemName.includes('shawarma')) {
-                                return { ...item, image: shormaImg };
-                            }
-                            // Check for pizza
-                            if (itemName === 'pizza' || itemName.includes('pizza')) {
-                                return { ...item, image: pizzaImg };
-                            }
-                            // Check for burger
-                            if (itemName === 'burger' || itemName.includes('burger')) {
-                                return { ...item, image: burgerImg };
-                            }
-                            // Check for sandwich
-                            if (itemName === 'sandwich' || itemName.includes('sandwich')) {
-                                return { ...item, image: sandwichImg };
-                            }
-                            // Check for chicken roll
-                            if (itemName === 'chicken roll' || itemName.includes('chicken roll') || itemName.includes('chickenroll')) {
-                                return { ...item, image: chickenRollImg };
-                            }
-                            // Check for patties/patis
-                            if (itemName === 'patties' || itemName === 'patis' || itemName.includes('patties') || itemName.includes('patis')) {
-                                return { ...item, image: pattiesImg };
-                            }
-                            if (itemName.includes('bhorta')) {
-                                return { ...item, image: bhortaImg };
-                            }
-                            if (itemName.includes('khichuri') && itemName.includes('dim')) {
-                                return { ...item, image: khichuriDimImg };
-                            }
-                            if (itemName.includes('khichuri') && itemName.includes('murgi')) {
-                                return { ...item, image: khichuriMurgiImg };
-                            }
-                            if (itemName.includes('fried rice') || (itemName.includes('fried') && itemName.includes('rice'))) {
-                                return { ...item, image: friedRiceImg };
-                            }
-                            if (itemName === 'mach' || itemName.includes('mach')) {
-                                return { ...item, image: machImg };
-                            }
-                            if (itemName.includes('teheri')) {
-                                return { ...item, image: teheriImg };
-                            }
-                            if (itemName.includes('polao') && itemName.includes('roast')) {
-                                return { ...item, image: polaoRoastImg };
-                            }
-                            if (itemName.includes('shada bhat') || itemName.includes('shada bhat')) {
-                                return { ...item, image: shadaBhatImg };
-                            }
-                            return item;
-                        });
+                        }
+                        
+                        // Remove duplicates based on item name (case-insensitive)
+                        const uniqueItems = itemsToDisplay.filter((item, index, self) =>
+                            index === self.findIndex((t) => 
+                                t.name?.toLowerCase().trim() === item.name?.toLowerCase().trim()
+                            )
+                        );
+                        
+                        // Replace item images with custom images using utility
+                        const itemsWithCustomImages = mapItemsWithImages(uniqueItems);
                         // Use proper kitchen image instead of placeholder
                         const shopImage = getShopImage(shopByName.name) || shopByName.image;
                         setShop({ ...shopByName, image: shopImage, items: itemsWithCustomImages });
@@ -368,63 +330,14 @@ function ShopDetail() {
                     if (tempKitchenData) {
                         try {
                             const kitchenData = JSON.parse(tempKitchenData);
-                            // Replace item images with custom images
-                            const itemsWithCustomImages = (kitchenData.items || []).map(item => {
-                                const itemName = item.name.toLowerCase().trim();
-                                // Check for chowmein/chawmein first
-                                if (itemName.includes('chawmein') || itemName.includes('chowmein')) {
-                                    return { ...item, image: chowmeinImg };
-                                }
-                                // Check for shorma/shawarma
-                                if (itemName === 'shorma' || itemName === 'shawarma' || itemName.includes('shorma') || itemName.includes('shawarma')) {
-                                    return { ...item, image: shormaImg };
-                                }
-                                // Check for pizza
-                                if (itemName === 'pizza' || itemName.includes('pizza')) {
-                                    return { ...item, image: pizzaImg };
-                                }
-                                // Check for burger
-                                if (itemName === 'burger' || itemName.includes('burger')) {
-                                    return { ...item, image: burgerImg };
-                                }
-                                // Check for sandwich
-                                if (itemName === 'sandwich' || itemName.includes('sandwich')) {
-                                    return { ...item, image: sandwichImg };
-                                }
-                                // Check for chicken roll
-                                if (itemName === 'chicken roll' || itemName.includes('chicken roll') || itemName.includes('chickenroll')) {
-                                    return { ...item, image: chickenRollImg };
-                                }
-                                // Check for patties/patis
-                                if (itemName === 'patties' || itemName === 'patis' || itemName.includes('patties') || itemName.includes('patis')) {
-                                    return { ...item, image: pattiesImg };
-                                }
-                                if (itemName.includes('bhorta')) {
-                                    return { ...item, image: bhortaImg };
-                                }
-                                if (itemName.includes('khichuri') && itemName.includes('dim')) {
-                                    return { ...item, image: khichuriDimImg };
-                                }
-                                if (itemName.includes('khichuri') && itemName.includes('murgi')) {
-                                    return { ...item, image: khichuriMurgiImg };
-                                }
-                                if (itemName.includes('fried rice') || (itemName.includes('fried') && itemName.includes('rice'))) {
-                                    return { ...item, image: friedRiceImg };
-                                }
-                                if (itemName === 'mach' || itemName.includes('mach')) {
-                                    return { ...item, image: machImg };
-                                }
-                                if (itemName.includes('teheri')) {
-                                    return { ...item, image: teheriImg };
-                                }
-                                if (itemName.includes('polao') && itemName.includes('roast')) {
-                                    return { ...item, image: polaoRoastImg };
-                                }
-                                if (itemName.includes('shada bhat') || itemName.includes('shada bhat')) {
-                                    return { ...item, image: shadaBhatImg };
-                                }
-                                return item;
-                            });
+                            // Remove duplicates based on item name (case-insensitive)
+                            const uniqueItems = (kitchenData.items || []).filter((item, index, self) =>
+                                index === self.findIndex((t) => 
+                                    t.name?.toLowerCase().trim() === item.name?.toLowerCase().trim()
+                                )
+                            );
+                            // Replace item images with custom images using utility
+                            const itemsWithCustomImages = mapItemsWithImages(uniqueItems);
                             setShop({
                                 _id: shopId,
                                 name: kitchenData.name,
@@ -517,11 +430,11 @@ function ShopDetail() {
 
                 {/* Shop Header */}
                 <div className="bg-white rounded-3xl shadow-xl overflow-hidden mb-8 border border-gray-100">
-                    <div className="relative h-80 overflow-hidden">
+                    <div className="relative h-80 overflow-hidden bg-gray-100">
                         <img
-                            src={getShopImage(shop.name) || shop.image}
+                            src={shopImage || shop.image}
                             alt={shop.name}
-                            className="w-full h-full object-cover"
+                            className="w-full h-full object-contain"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
                         <div className="absolute bottom-0 left-0 right-0 p-8">
@@ -567,6 +480,6 @@ function ShopDetail() {
             </div>
         </div>
     );
-}
+});
 
 export default ShopDetail;

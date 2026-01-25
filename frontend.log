@@ -2,8 +2,464 @@
 > frontend@0.0.0 dev
 > vite
 
+12:34:27 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
 
-  VITE v7.2.6  ready in 202 ms
+  VITE v7.2.6  ready in 655 ms
 
   ➜  Local:   http://localhost:5173/
-  ➜  Network: http://192.168.0.127:5173/
+  ➜  Network: http://192.168.0.103:5173/
+12:35:31 AM [vite] (client) hmr update /src/App.jsx, /src/index.css
+12:35:31 AM [vite] (client) hmr update /src/App.jsx, /src/index.css
+12:35:34 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+12:35:36 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:37 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:38 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:47 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:49 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:53 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:53 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:54 AM [vite] (client) hmr update /src/index.css, /src/pages/Orders.jsx
+12:35:54 AM [vite] (client) hmr update /src/index.css, /src/pages/OwnerOrders.jsx
+12:35:55 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+12:35:55 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+12:35:56 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+12:35:57 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:35:57 AM [vite] Internal server error: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx: Unexpected token, expected "," (380:0)
+
+  378 | }
+  379 |
+> 380 | export default ShopDetail;
+      | ^
+  381 |
+  Plugin: vite:react-babel
+  File: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx:380:0
+  378 |  }
+  379 |  
+  380 |  export default ShopDetail;
+      |  ^
+  381 |  
+      at constructor (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.unexpected (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:6644:16)
+      at JSXParserMixin.expect (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:6924:12)
+      at JSXParserMixin.parseCallExpressionArguments (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11307:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11250:29)
+      at JSXParserMixin.parseSubscript (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11184:19)
+      at JSXParserMixin.parseSubscripts (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11158:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11149:17)
+      at JSXParserMixin.parseUpdate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12495:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseVar (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13460:91)
+      at JSXParserMixin.parseVarStatement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13306:10)
+      at JSXParserMixin.parseStatementContent (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12927:23)
+      at JSXParserMixin.parseStatementLike (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12843:17)
+      at JSXParserMixin.parseModuleItem (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12820:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13392:36)
+      at JSXParserMixin.parseBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13385:10)
+      at JSXParserMixin.parseProgram (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12698:10)
+      at JSXParserMixin.parseTopLevel (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12688:25)
+      at JSXParserMixin.parse (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:14568:25)
+      at parse (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:14602:38)
+      at parser (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/core/lib/parser/index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/core/lib/transformation/normalize-file.js:64:37)
+      at normalizeFile.next (<anonymous>)
+      at run (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/core/lib/transformation/index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/core/lib/transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:261:32)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:273:13
+      at async.call.result.err.err (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:223:11)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:189:28
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/core/lib/gensync-utils/async.js:67:7
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:113:33
+      at step (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:287:14)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:273:13
+      at async.call.result.err.err (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/gensync/index.js:223:11)
+12:35:58 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:36:04 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:37:17 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+12:37:17 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+12:37:17 AM [vite] (client) hmr update /src/pages/KitchenManagement.jsx, /src/index.css
+12:37:21 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+12:41:14 AM [vite] (client) hmr update /src/pages/KitchenManagement.jsx, /src/index.css
+12:42:53 AM [vite] (client) hmr update /src/index.css, /src/components/OwnerItemCard.jsx
+12:42:54 AM [vite] (client) hmr update /src/index.css, /src/components/OwnerItemCard.jsx
+12:44:09 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+12:44:10 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+12:44:11 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+12:48:19 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+12:48:22 AM [vite] (client) page reload src/redux/orderSlice.js
+12:48:24 AM [vite] (client) page reload src/redux/orderSlice.js
+12:48:24 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+12:48:27 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+12:48:28 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+12:48:32 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+12:48:34 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+12:48:36 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+12:48:41 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+12:48:43 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+12:58:41 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+12:58:42 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+12:58:42 AM [vite] Internal server error: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/SignIn.jsx: Expected corresponding JSX closing tag for <form>. (173:6)
+
+  171 |           <span className="text-[#ff4d2d]">Sign Up</span>{" "}
+  172 |         </p>
+> 173 |       </div>
+      |       ^
+  174 |     </div>
+  175 |   );
+  176 | }
+  Plugin: vite:react-babel
+  File: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/SignIn.jsx:173:6
+  171 |            <span className="text-[#ff4d2d]">Sign Up</span>{" "}
+  172 |          </p>
+  173 |        </div>
+      |        ^
+  174 |      </div>
+  175 |    );
+      at constructor (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4756:16)
+      at JSXParserMixin.jsxParseElementAt (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElementAt (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12495:16)
+      at JSXParserMixin.parseExpression (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.parseReturnStatement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13218:28)
+      at JSXParserMixin.parseStatementContent (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12874:21)
+      at JSXParserMixin.parseStatementLike (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12843:17)
+      at JSXParserMixin.parseStatementListItem (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12823:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13392:61)
+      at JSXParserMixin.parseBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13385:10)
+      at JSXParserMixin.parseBlock (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13373:10)
+      at JSXParserMixin.parseFunctionBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12174:24)
+      at JSXParserMixin.parseFunctionBodyAndFinish (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12160:10)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13521:12
+      at JSXParserMixin.withSmartMixTopicForbiddingContext (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12477:14)
+      at JSXParserMixin.parseFunction (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13520:10)
+      at JSXParserMixin.parseFunctionStatement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13201:17)
+      at JSXParserMixin.parseStatementContent (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12867:21)
+      at JSXParserMixin.parseStatementLike (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12843:17)
+      at JSXParserMixin.parseModuleItem (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12820:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13392:36)
+      at JSXParserMixin.parseBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13385:10)
+12:58:42 AM [vite] Internal server error: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/SignIn.jsx: Expected corresponding JSX closing tag for <form>. (173:6)
+
+  171 |           <span className="text-[#ff4d2d]">Sign Up</span>{" "}
+  172 |         </p>
+> 173 |       </div>
+      |       ^
+  174 |     </div>
+  175 |   );
+  176 | }
+  Plugin: vite:react-babel
+  File: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/SignIn.jsx:173:6
+  171 |            <span className="text-[#ff4d2d]">Sign Up</span>{" "}
+  172 |          </p>
+  173 |        </div>
+      |        ^
+  174 |      </div>
+  175 |    );
+      at constructor (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4756:16)
+      at JSXParserMixin.jsxParseElementAt (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElementAt (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12495:16)
+      at JSXParserMixin.parseExpression (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.parseReturnStatement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13218:28)
+      at JSXParserMixin.parseStatementContent (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12874:21)
+      at JSXParserMixin.parseStatementLike (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12843:17)
+      at JSXParserMixin.parseStatementListItem (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12823:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13392:61)
+      at JSXParserMixin.parseBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13385:10)
+      at JSXParserMixin.parseBlock (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13373:10)
+      at JSXParserMixin.parseFunctionBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12174:24)
+      at JSXParserMixin.parseFunctionBodyAndFinish (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12160:10)
+      at /Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13521:12
+      at JSXParserMixin.withSmartMixTopicForbiddingContext (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12477:14)
+      at JSXParserMixin.parseFunction (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13520:10)
+      at JSXParserMixin.parseFunctionStatement (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13201:17)
+      at JSXParserMixin.parseStatementContent (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12867:21)
+      at JSXParserMixin.parseStatementLike (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12843:17)
+      at JSXParserMixin.parseModuleItem (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:12820:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13392:36)
+      at JSXParserMixin.parseBlockBody (/Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/@babel/parser/lib/index.js:13385:10)
+12:58:43 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+12:58:43 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+1:00:27 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+1:03:36 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+1:05:08 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+1:05:09 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+1:05:10 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+1:05:13 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+1:05:19 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+1:11:36 AM [vite] (client) hmr update /src/index.css, /src/pages/OwnerOrders.jsx
+1:11:49 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+1:50:03 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+1:50:03 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+1:50:06 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+1:55:54 AM [vite] (client) hmr update /src/pages/EditItem.jsx, /src/index.css
+2:03:10 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:03:11 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:03:11 AM [vite] (client) hmr update /src/pages/KitchenManagement.jsx, /src/index.css
+2:03:12 AM [vite] (client) hmr update /src/pages/KitchenManagement.jsx, /src/index.css
+2:03:14 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:03:16 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+2:03:19 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+2:03:20 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+2:03:20 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:03:22 AM [vite] (client) hmr update /src/index.css, /src/components/UserDashboard.jsx
+2:03:23 AM [vite] (client) hmr update /src/index.css, /src/components/UserDashboard.jsx
+2:03:27 AM [vite] (client) hmr update /src/index.css, /src/components/UserDashboard.jsx
+2:03:27 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:03:28 AM [vite] (client) hmr update /src/pages/KitchenManagement.jsx, /src/index.css
+2:03:53 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+2:03:53 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:03:53 AM [vite] (client) hmr update /src/index.css, /src/components/UserDashboard.jsx
+2:03:53 AM [vite] (client) hmr update /src/pages/KitchenManagement.jsx, /src/index.css
+2:03:53 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:03:53 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:03:54 AM [vite] (client) Pre-transform error: Failed to load url /src/utils/imageMapper.js (resolved id: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/utils/imageMapper.js) in /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx. Does the file exist?
+2:04:06 AM [vite] (client) Pre-transform error: Failed to load url /src/utils/imageMapper.js (resolved id: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/utils/imageMapper.js) in /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx. Does the file exist?
+2:05:08 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:07:08 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:07:27 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:07:33 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:09:00 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:09:01 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:09:16 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:09:24 AM [vite] (client) hmr update /src/index.css, /src/components/ItemCard.jsx
+2:09:30 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:09:34 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:15:55 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:15:56 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:18:36 AM [vite] (client) hmr update /src/index.css, /src/pages/OwnerOrders.jsx
+2:18:37 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+2:18:37 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+2:18:41 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+2:24:14 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+2:28:28 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+2:28:55 AM [vite] (client) hmr update /src/pages/OwnerOrders.jsx, /src/index.css
+2:28:58 AM [vite] (client) hmr update /src/App.jsx, /src/index.css
+2:29:00 AM [vite] (client) hmr update /src/App.jsx, /src/index.css
+2:29:05 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+2:29:10 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+2:31:08 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:31:10 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx
+2:31:16 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:31:16 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:31:17 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:35:19 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:35:21 AM [vite] (client) hmr update /src/index.css
+2:37:04 AM [vite] (client) hmr update /src/index.css
+2:37:07 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:37:08 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:37:14 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:37:14 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:37:17 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:37:21 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:39:04 AM [vite] (client) hmr update /src/index.css
+2:39:05 AM [vite] (client) hmr update /src/index.css
+2:39:10 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:39:10 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:39:16 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:39:27 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:39:31 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:39:33 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:40:35 AM [vite] (client) hmr update /src/index.css
+2:40:35 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:41:56 AM [vite] (client) hmr update /src/index.css
+2:41:57 AM [vite] (client) hmr update /src/index.css
+2:42:03 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:42:18 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:42:31 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:42:31 AM [vite] (client) hmr update /src/index.css
+2:44:12 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:44:13 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:44:21 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:44:27 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:46:23 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:46:27 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:46:36 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:48:29 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:48:32 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:48:43 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+2:53:51 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:53:57 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:54:37 AM [vite] (client) hmr update /src/index.css
+2:54:42 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:54:44 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:54:56 AM [vite] (client) hmr update /src/index.css
+2:54:56 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:55:53 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:55:53 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:55:55 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:56:24 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+2:59:48 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:59:48 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:59:48 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:59:49 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:59:50 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:59:53 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+2:59:57 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:01:25 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:01:26 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:01:31 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:01:34 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:01:35 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:04:35 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:06:21 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:07:41 AM [vite] (client) hmr update /src/pages/Checkout.jsx, /src/index.css
+3:16:15 AM [vite] (client) hmr update /src/pages/SignIn.jsx, /src/index.css
+3:26:22 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:22 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:24 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:26 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:28 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:31 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:31 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:32 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:26:32 AM [vite] (client) hmr update /src/index.css, /src/components/Nav.jsx
+3:33:05 AM [vite] (client) hmr update /src/pages/SignUp.jsx, /src/index.css
+3:42:00 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:42:05 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:42:07 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:42:08 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:42:08 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:42:09 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:43:53 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:43:54 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+3:43:57 AM [vite] (client) hmr update /src/index.css, /src/components/DeliveryBoy.jsx
+10:05:46 AM [vite] (client) hmr update /src/index.css, /src/components/OwnerItemCard.jsx
+10:08:04 AM [vite] (client) hmr update /src/index.css, /src/components/OwnerItemCard.jsx
+10:08:05 AM [vite] (client) hmr update /src/index.css, /src/components/OwnerItemCard.jsx
+10:08:06 AM [vite] (client) hmr update /src/index.css, /src/components/OwnerItemCard.jsx
+10:10:39 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+10:10:43 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+10:13:02 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx, /src/components/Nav.jsx
+10:13:03 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx, /src/components/Nav.jsx
+10:13:07 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx, /src/components/Nav.jsx
+10:13:08 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx, /src/components/Nav.jsx
+10:13:33 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+10:13:33 AM [vite] (client) hmr update /src/pages/ShopDetail.jsx, /src/index.css
+10:13:33 AM [vite] (client) hmr update /src/index.css, /src/pages/ShopDetail.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx, /src/components/Nav.jsx
+10:13:33 AM [vite] Internal server error: Failed to resolve import "../utils/imageMapper" from "src/pages/ShopDetail.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx:11:49
+  11 |  import { ClipLoader } from "react-spinners";
+  12 |  import { FaUtensils, FaMapMarkerAlt, FaShoppingCart } from "react-icons/fa";
+  13 |  import { getShopImage, mapItemsWithImages } from "../utils/imageMapper";
+     |                                                    ^
+  14 |  const ShopDetail = _s(React.memo(_c = _s(function ShopDetail2() {
+  15 |    _s();
+      at TransformPluginContext._formatLog (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28992:43)
+      at TransformPluginContext.error (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28989:14)
+      at normalizeUrl (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27112:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27170:32
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27138:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28790:14)
+      at async loadAndTransform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:22660:26)
+10:13:33 AM [vite] Internal server error: Failed to resolve import "../utils/imageMapper" from "src/pages/ShopDetail.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx:11:49
+  11 |  import { ClipLoader } from "react-spinners";
+  12 |  import { FaUtensils, FaMapMarkerAlt, FaShoppingCart } from "react-icons/fa";
+  13 |  import { getShopImage, mapItemsWithImages } from "../utils/imageMapper";
+     |                                                    ^
+  14 |  const ShopDetail = _s(React.memo(_c = _s(function ShopDetail2() {
+  15 |    _s();
+      at TransformPluginContext._formatLog (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28992:43)
+      at TransformPluginContext.error (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28989:14)
+      at normalizeUrl (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27112:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27170:32
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27138:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28790:14)
+      at async loadAndTransform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:22660:26)
+10:13:33 AM [vite] (client) Pre-transform error: Failed to load url /src/utils/imageMapper.js (resolved id: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/utils/imageMapper.js) in /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx. Does the file exist?
+10:13:33 AM [vite] (client) Pre-transform error: Failed to load url /src/utils/imageMapper.js (resolved id: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/utils/imageMapper.js) in /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx. Does the file exist?
+10:13:33 AM [vite] (client) Pre-transform error: Failed to load url /src/utils/imageMapper.js (resolved id: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/utils/imageMapper.js) in /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx. Does the file exist?
+10:13:33 AM [vite] Internal server error: Failed to resolve import "../utils/imageMapper" from "src/pages/ShopDetail.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/meherinsohani/Downloads/UniCan-main/Frontend/src/pages/ShopDetail.jsx:11:49
+  11 |  import { ClipLoader } from "react-spinners";
+  12 |  import { FaUtensils, FaMapMarkerAlt, FaShoppingCart } from "react-icons/fa";
+  13 |  import { getShopImage, mapItemsWithImages } from "../utils/imageMapper";
+     |                                                    ^
+  14 |  const ShopDetail = _s(React.memo(_c = _s(function ShopDetail2() {
+  15 |    _s();
+      at TransformPluginContext._formatLog (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28992:43)
+      at TransformPluginContext.error (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28989:14)
+      at normalizeUrl (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27112:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27170:32
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:27138:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:28790:14)
+      at async loadAndTransform (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:22660:26)
+      at async viteTransformMiddleware (file:///Users/meherinsohani/Downloads/UniCan-main/Frontend/node_modules/vite/dist/node/chunks/config.js:24532:20)
+10:14:27 AM [vite] (client) hmr update /src/index.css, /src/App.jsx, /src/components/OwnerItemCard.jsx, /src/pages/EditItem.jsx, /src/components/Nav.jsx
+10:17:08 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css
+10:17:10 AM [vite] (client) hmr update /src/pages/Landing.jsx, /src/index.css

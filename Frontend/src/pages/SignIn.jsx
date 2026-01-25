@@ -28,10 +28,13 @@ function SignIn() {
   const handleSignIn = async () => {
     setLoading(true);
     try {
+      // Normalize email: trim whitespace and convert to lowercase
+      const normalizedEmail = email.trim().toLowerCase();
+      
       const result = await axios.post(
         `${serverUrl}/api/auth/signin`,
         {
-          email,
+          email: normalizedEmail,
           password,
         },
         { withCredentials: true }

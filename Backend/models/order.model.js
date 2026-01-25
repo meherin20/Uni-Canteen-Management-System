@@ -33,6 +33,11 @@ const orderSchema = new mongoose.Schema({
             enum: ["Water", "Coke", "Sprite", null],
             default: null
         },
+        quantity: {
+            type: Number,
+            default: 0,
+            min: 0
+        },
         price: {
             type: Number,
             default: 0
@@ -93,7 +98,19 @@ const orderSchema = new mongoose.Schema({
         type: Date,
         default: null
     },
+    onTheWayAt: {
+        type: Date,
+        default: null
+    },
     deliveredAt: {
+        type: Date,
+        default: null
+    },
+    paymentConfirmedAt: {
+        type: Date,
+        default: null
+    },
+    broadcastedAt: {
         type: Date,
         default: null
     }
