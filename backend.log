@@ -975,3 +975,4 @@ To eliminate this warning, add "type": "module" to /Users/meherinsohani/Download
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
 Server is running on port 8000
 MongoDB connected successfully
+Login attempt failed - User not found for email: msohani2330420@bscse.uiu.ac.bd
